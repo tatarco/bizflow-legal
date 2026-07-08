@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b5cf0"/>
+      <stop offset="1" stop-color="#2a2fb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#g)"/>
+  <!-- growth bars accent -->
+  <g fill="#ffffff" opacity="0.16">
+    <rect x="628" y="612" width="70" height="150" rx="16"/>
+    <rect x="726" y="540" width="70" height="222" rx="16"/>
+    <rect x="824" y="452" width="70" height="310" rx="16"/>
+  </g>
+  <!-- B monogram -->
+  <text x="188" y="742" font-family="Helvetica, Arial, sans-serif" font-size="720" font-weight="700" fill="#ffffff">B</text>
+</svg>
